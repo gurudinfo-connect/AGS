@@ -5,10 +5,10 @@ import Footer from './components/Footer.jsx';
 import { useReveal, useScrollState, usePointerEffects } from './hooks/useEffects.js';
 import { SITE_NAME } from './data/site.js';
 import services from './data/services.js';
-import { helpPreviewEnabled, helpRoot } from './data/sendmeHelp.js';
+import { helpRoot } from './data/sendmeHelp.js';
 import { baridHelpRoot } from './data/baridHelp.js';
 const BaridHelp = lazy(() => import('./pages/BaridHelp.jsx'));
-const SendmeHelp = helpPreviewEnabled ? lazy(() => import('#sendme-help-page')) : null;
+const SendmeHelp = lazy(() => import('./pages/SendmeHelp.jsx'));
 
 import Home from './pages/Home.jsx';
 import AboutPage from './pages/About.jsx';
@@ -36,8 +36,8 @@ const ROUTES = {
 
 function resolve(path) {
   if (path === baridHelpRoot || path.startsWith(baridHelpRoot + '/')) return { Page: BaridHelp, ...meta('Barid-IN Help Center | AGS', 'Barid-IN user and administrator guides and FAQs.', 'services', 'page-sendme-help'), standalone: true }; 
-  if (helpPreviewEnabled && (path === helpRoot || path.startsWith(helpRoot + '/'))) {
-    return { Page: SendmeHelp, ...meta('Send ME/U Help Center | AGS', 'Send ME/U user documents and FAQs — internal review preview.', 'services', 'page-sendme-help'), standalone: true };
+  if (path === helpRoot || path.startsWith(helpRoot + '/')) {
+    return { Page: SendmeHelp, ...meta('Send ME/U Help Center | AGS', 'Send ME/U user guidance, document topics and FAQs.', 'services', 'page-sendme-help'), standalone: true };
   }
   if (ROUTES[path]) return ROUTES[path];
   if (path.startsWith('/service/')) {

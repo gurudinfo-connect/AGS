@@ -33,9 +33,9 @@ The Job Application form now sends the application (with the resume attached) to
 3. `npm run build` (env values are baked in at build time) and upload `dist/`.
 Code: `src/services/emailService.js` and `src/sections/ApplyForm.jsx`. (Other forms such as Contact still use mailto.)
 
-## Send ME/U Help Center — internal review
+## Send ME/U Help Center — public guidance and private review
 
-The Services page now contains a Send ME/U Help Center section in development and in the explicit review build. It includes all 23 supplied original Word documents, readable article pages, topic navigation, full-text search, 15 editorial FAQs and original document download links. The supplied logo is used in the Help Center header. All documents retain their original working-draft text and warnings.
+The Services page and Send ME/U Help Center are visible in every build. The normal public build includes 23 documentation-topic articles with general guidance, search and 15 public FAQs. Development and the explicit private review build additionally include all 23 original Word drafts, full draft text, draft FAQs and download links. The supplied logo is used in the Help Center header. All documents retain their original working-draft text and warnings.
 
 ### Run on Windows / PowerShell
 
@@ -53,13 +53,13 @@ npm run build:help-preview
 npm run preview:help
 ```
 
-This writes `dist-help-preview/`, with a `noindex, nofollow` meta tag. It is not access control: use only in a private review environment. Do not deploy it publicly. The normal `npm run build` produces `dist/` with the unapproved Help Center hidden and the document module excluded via the Vite alias. Existing AGS services remain unchanged.
+This writes `dist-help-preview/`, with a `noindex, nofollow` meta tag. It is not access control: use only in a private review environment. Do not deploy it publicly. The normal `npm run build` produces `dist/` with both Help Centers visible and unapproved legal files and draft text excluded via the Vite content alias. Existing AGS services remain unchanged.
 
 ### Legal approval and maintenance
 
 - All 23 original documents explicitly state legal and technical review is required. The effective dates, policy URLs, feature availability, encryption/retention and other placeholders must be verified by the company before publication.
 - Original Word files: `src/assets/sendme-docs/`. Web text index: `src/data/sendmeDocuments.json`. After replacing the Word files with approved versions (keep filenames and headings stable), run `python scripts/generate-sendme-docs.py` using Python 3, then review the index, FAQs (`src/data/sendmeHelp.js`), Help Center warnings and Services copy against approved content.
-- To make the approved Help Center public, update the mode gate in `src/data/sendmeHelp.js` and the `#sendme-help-page` alias in `vite.config.js`, replace the review labels and update FAQs. Build and test production routes and all download links before deployment. Do not use the preview build for public release.
+- To publish approved legal documents, replace the drafts with approved files, regenerate the text index, and update `#sendme-help-content` in `vite.config.js` to an approved-content module (not the private review module); update labels and FAQs to match. Build and test production routes and all download links before deployment. Do not use the preview build for public release.
 
 ### Verification performed on the updated source
 
@@ -67,13 +67,19 @@ All 23 source Word files were checked byte-for-byte against the uploaded ZIP and
 
 ## Barid-IN Help Center
 
-The Services page includes an independent Barid-IN support section, with the supplied logo, 43 chapters from the December 2026 user and administrator manual, 40 editorial FAQs linked to source chapters, search, collapsible topics, article sharing, previous/next navigation and a downloadable plain-text guide. The earlier Send ME/U integration is retained unchanged.
+The Services page includes an independent Barid-IN support section, with the supplied logo, 43 chapters from the December 2026 user and administrator manual, 40 editorial FAQs linked to source chapters, search, collapsible topics, article sharing, previous/next navigation and a downloadable plain-text guide. The Send ME/U Help Center is also visible in production.
 
 Routes:
 - `/#/services/barid-help` — Help Center
 - `/#/services/barid-help/documents` — all 43 chapters
 - `/#/services/barid-help/faq` — 40 FAQs
 
-Run `npm ci` then `npm run dev` to view both Help Centers. `npm run build` produces the public text-based Barid-IN guides in `dist/`. The original 46-page Barid-IN Word manual and 35 chapter screenshots are included in `src/assets/barid-review/` and enabled only for development and `npm run build:help-preview` / `npm run preview:help`. The screenshots contain employee or test-workspace information: redact and approve them before switching the `#barid-review-assets` alias in `vite.config.js` to the illustrated asset module for production. The preview is not access control; keep it private. Send ME/U legal drafts remain review-only as described above.
+Run `npm ci` then `npm run dev` to view both Help Centers. `npm run build` produces the public text-based Barid-IN guides in `dist/`. The original 46-page Barid-IN Word manual and 35 chapter screenshots are included in `src/assets/barid-review/` and enabled only for development and `npm run build:help-preview` / `npm run preview:help`. The screenshots contain employee or test-workspace information: redact and approve them before switching the `#barid-review-assets` alias in `vite.config.js` to the illustrated asset module for production. The preview is not access control; keep it private. Send ME/U legal drafts remain review-only; public guidance and FAQs are available in all builds.
 
 Content lives in `src/data/baridDocuments.json`, `src/data/baridHelp.js`, `public/assets/barid-user-guide.txt`; the page is `src/pages/BaridHelp.jsx`. The uploaded ticketing application source was used to cross-check routes and mail behavior; no ticketing backend files, environment credentials or repository history were copied into AGS. Links to the product and application come from the supplied manual. SMTP is the provider in the supplied source; actual delivery and live deployment are not verified. The chapter text was compared with the original document and original manual bytes verified. JSX was syntax-transpiled for isolated browser testing; the normal Vite build, actual downloads and full browser regression require verification in your environment.
+
+## Deploy both Help Centers
+
+Use `npm ci && npm run build` and publish `dist` on Vercel, Render Static Site and Netlify. If the repository contains the AGS folder, select AGS as the root/base directory. For a Render Web Service, use your existing working static-server start command. Do not use `build:help-preview` for public hosting. No new environment variables are required for either Help Center. Keep existing EmailJS settings unchanged. Verify both cards at `/#/services` and routes `/#/services/sendme-help` and `/#/services/barid-help`.
+
+Visibility fix verification: isolated Chromium checks with simulated production and development environment values passed both Services cards, both Help Center routes, all 23 Send ME/U topic routes, 43 Barid-IN directory entries, 40 + 15 FAQs, search, mobile navigation, and mode-specific original-download visibility. This was not a Vite production build; run the standard build on your host.

@@ -28,7 +28,7 @@ export default function ServicesPage() {
             <li><Link to="/services#ats"><Icon name="fa-solid fa-microchip" /> Technology Solutions &middot; ATS</Link></li>
             <li><Link to="/services#ahs"><Icon name="fa-solid fa-user-tie" /> HR Solutions &middot; AHS</Link></li>
             <li><Link to="/services#barid"><Icon name="fa-solid fa-book-open" /> Barid-IN User Documents</Link></li>
-            {helpPreviewEnabled && <li><Link to="/services#sendme"><Icon name="fa-solid fa-book-open" /> Send ME/U User Documents</Link></li>}
+            <li><Link to="/services#sendme"><Icon name="fa-solid fa-book-open" /> Send ME/U User Documents</Link></li>
           </ul>
         </div></div>
       </section>
@@ -47,20 +47,20 @@ export default function ServicesPage() {
           </div>
         </div></div>
       </section>
-      {helpPreviewEnabled && <section className="section" id="sendme" aria-labelledby="sendmeTitle">
+      <section className="section" id="sendme" aria-labelledby="sendmeTitle">
         <div className="container"><div className="panel panel-wide group-block">
           <div style={{display:'flex',alignItems:'center',gap:'1rem',flexWrap:'wrap'}}>
             <img src={asset('logos/sendme-logo.webp')} alt="Send ME/U logo" width="76" height="76" style={{objectFit:'contain',flexShrink:0}} />
-            <div><p className="eyebrow" style={{marginBottom:'.35rem'}}>Product support · Review preview</p><h2 id="sendmeTitle" style={{marginBottom:0}}>Send ME/U – User Documents & FAQs</h2></div>
+            <div><p className="eyebrow" style={{marginBottom:'.35rem'}}>Product support{helpPreviewEnabled ? ' · Review preview' : ''}</p><h2 id="sendmeTitle" style={{marginBottom:0}}>Send ME/U – User Documents & FAQs</h2></div>
           </div>
-          <p className="lead" style={{marginTop:'1rem'}}>Browse the Help Center, read all 23 supplied policy drafts and find answers to frequently asked questions. Documents are pending legal and technical review.</p>
+          <p className="lead" style={{marginTop:'1rem'}}>{helpPreviewEnabled ? 'Browse the Help Center, read all 23 supplied policy drafts and find answers to frequently asked questions. Documents are pending legal and technical review.' : 'Explore Send ME/U user guidance, 23 documentation topics and frequently asked questions. Final policy documents will be available after approval.'}</p>
           <div style={{display:'flex',gap:'.75rem',flexWrap:'wrap'}}>
-            <Link className="btn btn-blue btn-sm" to={helpRoot}>Open Help Center <Icon name="fa-solid fa-arrow-right" /></Link>
+            <Link className="btn btn-blue btn-sm" to={helpRoot}>Open Send ME/U Help Center <Icon name="fa-solid fa-arrow-right" /></Link>
             <Link className="btn btn-gold btn-sm" to={helpRoot+'/documents'}>User Documents</Link>
             <Link className="btn btn-gold btn-sm" to={helpRoot+'/faq'}>FAQs</Link>
           </div>
         </div></div>
-      </section>}
+      </section>
 
       <section className="section" id="ats" aria-labelledby="atsTitle">
         <div className="container"><div className="panel panel-wide group-block">
