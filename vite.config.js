@@ -1,0 +1,10 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import { fileURLToPath } from 'node:url';
+
+// base './' lets the built site run from any folder or sub-path of a static host.
+export default defineConfig(({ mode, command }) => ({
+  resolve: { alias: { '#barid-review-assets': fileURLToPath(new URL(command === 'serve' || mode === 'help-preview' ? './src/data/baridReviewAssets.js' : './src/data/baridReviewDisabled.js', import.meta.url)), '#sendme-help-page': fileURLToPath(new URL(command === 'serve' || mode === 'help-preview' ? './src/pages/SendmeHelp.jsx' : './src/pages/SendmeHelpDisabled.jsx', import.meta.url)) } },
+  base: './',
+  plugins: [react(), { name: 'sendme-preview-noindex', transformIndexHtml() { return mode === 'help-preview' ? [{ tag: 'meta', attrs: { name: 'robots', content: 'noindex, nofollow' }, injectTo: 'head' }] : []; } }],
+}));

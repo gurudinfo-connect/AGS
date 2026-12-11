@@ -1,0 +1,8 @@
+
+# secrets / local config
+.env
+.env.local
+
+node_modules/
+dist/
+dist-help-preview/

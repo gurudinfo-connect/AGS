@@ -1,0 +1,681 @@
+BARID-IN — USER & ADMINISTRATOR MANUAL
+December 2026 · Text edition
+
+Features depend on your organization, permissions and deployed version.
+
+CHAPTER 01 — Access Barid-IN and sign in
+Purpose and overview
+
+Barid-IN is an internal service management and collaboration workspace. Its sign-in page is the entry point for administrators, HR users and employees. The public product website introduces the tool; the application URL opens the operational workspace or redirects to authentication. A valid organization-issued account is required to use protected screens.
+
+How to use this feature
+
+Open the application link from the cover page. Enter the email address and password issued by your organization, checking spelling and keyboard case. Select Sign in. After successful authentication, use the dashboard and menu associated with your account role. If your organization has not created an account, contact its administrator rather than attempting to use another person’s credentials.
+
+Expected result and follow-up
+
+The application should show the appropriate dashboard and signed-in profile. If a sign-in attempt fails, confirm the account is active and ask the administrator to reset access if necessary. Sign out after using a shared computer.
+
+Important:  Access is role- and company-scoped; entering an administrator route directly does not authorize administrator actions. Never include passwords in tickets or screenshots.
+
+CHAPTER 02 — Administrator dashboard
+Purpose and overview
+
+The administrator dashboard is the central monitoring screen for the organization. It presents ticket and workload indicators, recent trends, open-ticket status and priority distributions, together with organization-level measures such as SLA compliance, employee counts, projects and pending requests. The values shown in the screenshot are example data, not a live service report.
+
+How to use this feature
+
+Begin each workday by reviewing open and unassigned work. Check tickets awaiting acceptance, items requiring action and escalations. Use the ticket list or incident queue to open the records behind a concerning metric. Compare SLA performance and the status/priority charts to decide which queue needs attention. Review pending employee requests and projects separately from ticket work.
+
+Expected result and follow-up
+
+The dashboard helps administrators identify delays and allocate staff before service commitments are missed. After making an assignment or updating a ticket, return to the relevant queue to verify its new status; dashboard totals may update as records change.
+
+Important:  A dashboard is a summary, not a substitute for checking the individual ticket, its SLA deadline and current assignee.
+
+CHAPTER 03 — Employee dashboard
+Purpose and overview
+
+The employee dashboard brings together personal work and service requests. It shows recently updated tickets, work awaiting acceptance or a response, open tasks, active projects and recent notifications. Employees use this screen to understand what needs their attention without browsing every company ticket.
+
+How to use this feature
+
+Use Create a ticket to report a problem or request a service. Review the recently updated ticket list and open an item to read its description and current status. Check the acceptance and response indicators to identify assigned work or questions requiring an answer. Open My tasks and My active projects to review deadlines and associated responsibilities. Read the latest notification before starting work.
+
+Expected result and follow-up
+
+An employee can track requests they raise and work assigned to them. A ticket assigned by an administrator should be visible within the employee’s permitted scope, and the acceptance action becomes available if the assignment requires confirmation.
+
+Important:  The employee view is intentionally narrower than the administrator view. Use the appropriate account and do not expect access to unrelated company records.
+
+CHAPTER 04 — New account and empty states
+Purpose and overview
+
+A newly created employee account may display zero tickets, no current tasks and no active projects. This is an expected empty state when no relevant work has been recorded or assigned. The dashboard still provides the main navigation, Create a ticket and access to employee services.
+
+How to use this feature
+
+Confirm the account name and role at the top of the screen. Create a test request only if your organization permits it, or ask an administrator to assign an appropriate training ticket. Open the Incidents or Workspace section to see the available personal queues. Use Messages to contact an authorized colleague and the service catalogue to discover available request types.
+
+Expected result and follow-up
+
+After a valid ticket or task is created and becomes visible to the account, the corresponding list and indicators should populate. If work is expected but does not appear, check the ticket assignee, requester, account status and active filters before assuming the application is broken.
+
+Important:  Empty states do not mean the system has no company records; they represent the current account’s visible data.
+
+CHAPTER 05 — People directory and account management
+Purpose and overview
+
+The People page helps authorized staff locate employees and maintain the organizational directory. Cards summarize user information, roles and department membership. Departments and teams are important because they determine routing, access and eligible recipients for work and notifications.
+
+How to use this feature
+
+Open Business applications and choose People. Search for a person or use the department and role filters to narrow the list. Administrators can choose Add person to create a new account, enter the required identity and contact details, and select the correct role and department. Open an existing account to review its configuration, update details, reset access or deactivate it if permitted.
+
+Expected result and follow-up
+
+A correctly configured employee becomes eligible for applicable assignment and communication features. Confirm the person’s email address, active status and team before assigning a ticket. HR users have a scoped directory; employees can locate colleagues through permitted messaging functions.
+
+Important:  Use least-privilege roles and avoid creating duplicate accounts. Deactivation and access changes should follow your organization’s offboarding process.
+
+CHAPTER 06 — Visual task boards
+Purpose and overview
+
+The visual task board is a Kanban-style representation of the ticket queue. It separates work into lifecycle columns such as New, Open, Assigned, In progress, Pending and Resolved. Each card provides a compact summary so staff can inspect the distribution of active work and identify bottlenecks.
+
+How to use this feature
+
+Choose Visual task boards from the top navigation. Use the status tabs, search and available filters to isolate the queue you need. Scan the column headings and individual cards for priority, ticket reference and assigned owner. Open a card to read the full details and use the permitted action buttons to update the record. Switch to List view if you need to compare many fields at once.
+
+Expected result and follow-up
+
+When a ticket progresses through its lifecycle, its status determines the appropriate column. Review Pending and Assigned work regularly so that blocked items and unaccepted assignments do not remain unattended. Administrators can use this overview to balance queues across staff.
+
+Important:  Board visibility and ticket actions depend on your role. Do not assume every card can be moved directly or that all status changes are allowed.
+
+CHAPTER 07 — All incidents and list view
+Purpose and overview
+
+The list view displays incidents in a structured table with identifiers, short descriptions, statuses, priorities, requester and assignee information, categories and SLA indicators. This is useful for searching records, comparing ownership and identifying urgent work without opening each item.
+
+How to use this feature
+
+Open Incidents and select All incidents or My incidents according to your role. Enter the reference or a keyword in the search box. Use status, priority, category, assignee and date filters as needed. Review the returned rows and open the matching ticket. Authorized staff may select multiple tickets and use supported bulk actions for assignment, status or priority changes.
+
+Expected result and follow-up
+
+For an incident review, check that the selected filters match the intended period and scope. Open individual records before making important decisions. Clear filters if a known ticket is missing, then verify whether the account has access to the record.
+
+Important:  Bulk actions change multiple records; review the selection and chosen action carefully before confirming.
+
+CHAPTER 08 — Incident queues and quick navigation
+Purpose and overview
+
+The Incidents menu provides shortcuts to frequently used ticket queues. Instead of rebuilding filters each time, authorized users can open queues such as Open, Unassigned, Assigned to me, In progress, Pending, Escalated, SLA breached, Resolved and Closed. Personal menus expose only the actions and queues applicable to the account.
+
+How to use this feature
+
+Choose Report an incident to begin a new request. Use Unassigned to identify work without an owner, Assigned to me to review personal responsibility, and In progress for active work. Open Pending when following up on blocked items. Administrators should inspect Escalated and SLA breached queues for items needing intervention. Use Resolved and Closed to check completed work and historical outcomes.
+
+Expected result and follow-up
+
+Each queue should present records matching its selected state or responsibility. Select the record, review the current situation and take the next permitted action. Return to the queue after updating the ticket to confirm that the change is reflected.
+
+Important:  An incident queue is a filtered view of existing records; opening a queue does not create or change a ticket.
+
+CHAPTER 09 — Favorites and watched tickets
+Purpose and overview
+
+Favorites provide quick access to important tickets. The starred list lets a user pin records for convenient follow-up, while the watched-ticket view shows records where the user has been added as a watcher. These features help users follow work that they need to revisit without confusing it with their assigned workload.
+
+How to use this feature
+
+Open the relevant ticket and use the star control to add it to Favorites. Choose Favorites from the navigation bar and select Starred tickets to return to the record. Remove the star when the shortcut is no longer useful. Choose Tickets I am watching to review the work you follow and open its details. Use search and filters if the list grows.
+
+Expected result and follow-up
+
+A starred or watched ticket is easier to locate, but neither action changes the ticket owner, priority or status. Users who only watch a record may have read-only access. Continue to use Assigned to me or Workspace for actual assigned work.
+
+Important:  Pinning is a personal organization aid. It is not a replacement for assigning an employee or adding a formal update to a ticket.
+
+CHAPTER 10 — Create and submit a ticket
+Purpose and overview
+
+Creating a ticket establishes a traceable record for a problem, service need, question or change. A good ticket identifies the affected person, describes the issue clearly and provides the correct category. Authorized staff may also specify the priority, team, assignee and related project according to the fields available.
+
+How to use this feature
+
+Choose Incidents → Report an incident or Create a ticket on the dashboard. Select the appropriate ticket type and requester. Enter a concise short description, then explain the issue, its impact and relevant context in the detailed description. Select category and subcategory; attach relevant permitted evidence. Set priority or impact/urgency where exposed. Choose an eligible assignee or team if authorized, otherwise use the configured routing. Review the form and submit.
+
+Expected result and follow-up
+
+Open the generated ticket and record its reference number. Verify the description, requester, status, category, assignment and SLA indicators. If a field is incorrect, use the permitted editing controls or ask a staff member to correct it.
+
+Important:  Example subject: “Cannot connect to office VPN.” Include useful error details, not passwords, private keys or confidential records.
+
+CHAPTER 11 — Ticket details and ownership
+Purpose and overview
+
+The ticket detail page is the authoritative workspace for an individual record. It combines the reference, description, requester, classification, priority, lifecycle ribbon, conversation, watchers, SLA information and an action panel. Staff use it to evaluate the request and move it through the appropriate workflow.
+
+How to use this feature
+
+Open the ticket from the incident list, board or notification. Read the description and check the requester, priority and category. Inspect the assignment and acceptance state. Authorized staff can choose Assign or Reassign and select an eligible team or employee. Review the SLA deadline before selecting the next action. Add a clear operational note if the assignment needs context.
+
+Expected result and follow-up
+
+After assignment, confirm the correct employee is displayed and that the status is appropriate. The assigned person should receive the applicable in-app notification, and the backend can queue an email when mail is configured. The ticket reference and history remain the tracking mechanism.
+
+Important:  Only use actions shown for your role and current state. The existence of an email job does not prove mailbox delivery.
+
+CHAPTER 12 — Assigned work on the employee dashboard
+Purpose and overview
+
+When an authorized administrator or staff member assigns a ticket to an employee, the employee needs a reliable way to discover the work. The personal dashboard and notification controls surface relevant assigned tickets. Depending on the configured email system, the employee may also receive an automatic email alert.
+
+How to use this feature
+
+Sign in with the assigned employee account. Review the dashboard’s recently updated tickets and acceptance-related indicator. Open the notification or select the assigned ticket from the list. Confirm the title, requester, assigned owner and priority. Read the description and any supporting evidence before accepting or responding to the work.
+
+Expected result and follow-up
+
+The employee should see the same reference that the administrator created, within their authorized scope. If acceptance is required, open the ticket and use the acceptance prompt. The administrator can review the resulting status and history from their own account.
+
+Important:  If the ticket is visible in the tool but the email is absent, check Email Management separately. If the record itself is missing, verify account, assignment and filters.
+
+CHAPTER 13 — Accept or decline an assignment
+Purpose and overview
+
+An assignment is not always an immediate confirmation that the employee has taken responsibility. The implementation includes an acceptance workflow for assigned employees. The prompt allows an employee to acknowledge ownership or decline work with a reason so that administrators can find another suitable owner.
+
+How to use this feature
+
+Open a ticket assigned to you and read the entire request. Check whether you can handle the issue and whether its category and priority are appropriate. Select Accept ticket to acknowledge ownership. If you cannot take the assignment, choose Decline and supply the required reason. Use a factual explanation that helps the administrator reroute the request.
+
+Expected result and follow-up
+
+Acceptance enables the next permitted work actions. A declined assignment is cleared and relevant staff are notified so that the item can be reassigned. Review the ticket status and history after either action. Administrators should monitor awaiting-acceptance and unassigned work regularly.
+
+Important:  Declining an assignment is not the same as closing or resolving the requester’s problem. It returns the work for further routing.
+
+CHAPTER 14 — Start work and update progress
+Purpose and overview
+
+After an employee accepts an assignment, the ticket becomes the working record for the resolution process. The action panel provides controls appropriate to its current state, including starting work, recording progress, setting pending and resolving when the issue is complete.
+
+How to use this feature
+
+Select Start work when investigation or execution begins. Use Update progress to record meaningful milestones, findings or remaining work. If further information is required, send a requester-visible reply and set the ticket pending when appropriate. Resume work once the dependency is removed. When the solution has been delivered, use Resolve and enter a clear resolution note.
+
+Expected result and follow-up
+
+The requester and authorized staff can review the current status and recorded updates. A resolved item can be reviewed for closure or reopened when the problem persists, subject to permissions. Check the SLA panel and conversation throughout the work rather than waiting until the deadline has passed.
+
+Important:  Keep progress notes factual. Do not resolve an issue merely to reduce the open count; resolution should reflect the actual outcome.
+
+CHAPTER 15 — Reassign an existing ticket
+Purpose and overview
+
+Reassignment changes the owner of an existing ticket when the current employee or team cannot complete it or when another person is better suited to handle it. The original reference and history remain important because they preserve context across handoffs.
+
+How to use this feature
+
+Open the ticket as an authorized staff member and select Reassign. Search the eligible employee or team list and select the new owner. Check the proposed assignment against the ticket’s category, skills required and current workload. Confirm the change and add an appropriate handover note when necessary. Inform the new assignee through the applicable ticket workflow.
+
+Expected result and follow-up
+
+Verify that the updated owner appears in the ticket detail and that the action is reflected in the history. If an employee acceptance is required, the new owner must accept before taking the next work action. The new assignment should become visible in the employee’s own queue.
+
+Important:  Reassignment does not create a new ticket. Avoid duplicating the original issue; use its existing reference to retain the conversation and audit trail.
+
+CHAPTER 16 — Ticket conversation and SLA monitoring
+Purpose and overview
+
+The conversation provides a history of communication between the requester and people working on the ticket. Public replies communicate with the requester, while authorized internal notes record staff-only operational context. The SLA panel provides timing information used to manage response and resolution commitments.
+
+How to use this feature
+
+Open the ticket and read the existing conversation before adding a reply. Choose the requester-visible reply option when asking for information or providing an update. Use an internal note only when available and appropriate for staff coordination. Attach permitted supporting files if relevant. Check the SLA indicator and use the allowed escalation or pending actions when necessary.
+
+Expected result and follow-up
+
+Confirm the message appears in the correct conversation mode. Review the deadline, status and priority after making an update. A requester-visible answer should be clear enough for the recipient to understand the current state or next requested action. Staff should use the official ticket record even when discussing work through chat.
+
+Important:  Internal notes are not a place to store secrets. Verify visibility before sending sensitive operational information.
+
+CHAPTER 17 — My workspace and involvement
+Purpose and overview
+
+My workspace consolidates tickets in which the signed-in user is involved. It allows staff and employees to switch between different relationships to a ticket, such as raised, assigned, watched, commented or escalated, according to the implementation and user scope.
+
+How to use this feature
+
+Open Workspace from the top navigation. Review the summary indicators and choose the involvement tab that fits your purpose. Use the search and available status, priority and type filters to locate work. Open a row to inspect the latest conversation and action panel. Use the assigned tab for work you own, and the raised tab for requests you submitted.
+
+Expected result and follow-up
+
+The workspace helps prevent missed follow-ups when a user has several responsibilities. Check the next action and current owner for each important item. A watched item remains distinct from work that you are responsible for completing. After a ticket update, return to the relevant view to confirm the new state.
+
+Important:  Workspace is permission-filtered. It does not grant access to every ticket simply because a user knows its reference.
+
+CHAPTER 18 — To-do, tasks and employee requests
+Purpose and overview
+
+The To-do area supports personal or team tasks and employee requests, including leave-related requests. This is separate from the incident lifecycle: a request approval concerns the employee service request, whereas accepting a ticket acknowledges work assignment.
+
+How to use this feature
+
+Open Business applications → To-do. Choose the tasks tab and the appropriate My, Team or All scope if available. Create an authorized task with a title, assignee, priority and due date, then update its status or notes as work progresses. For employee requests, open Requests & leave and choose New request. Select the type, add a reason and dates where required, and submit. Authorized HR or admin reviewers can open pending requests and approve or reject them.
+
+Expected result and follow-up
+
+Employees can track the request decision in the list and cancel where permitted. Review pending and overdue work on a regular basis. Notifications and reminders are supported by the source implementation; check the actual record for the definitive decision.
+
+Important:  Do not enter unnecessary medical or personal details in a leave request. Follow your organization’s request and approval rules.
+
+CHAPTER 19 — Business applications launcher
+Purpose and overview
+
+The Business applications screen is a central launchpad for the available modules. Instead of navigating through every top-level menu, users can open authorized ticket, task, project, reporting, communication and administrative features from a single location.
+
+How to use this feature
+
+Open the top-right Menu, choose All and select Business applications. Locate the tile for the feature you need: incidents, service requests, questions, changes, tickets, boards, workspace, projects, To-do, reports, People, Messages, knowledge, service catalogue, activity log or configuration. Select the module to open its own interface. Return to the launcher when switching between different types of work.
+
+Expected result and follow-up
+
+The launcher provides access consistent with the signed-in account’s role. Administrators can use administrative modules, while employees use the features appropriate to their personal work and requests. If a required tile is absent, verify permissions with an administrator rather than attempting a protected route directly.
+
+Important:  Menus and tiles may differ between roles and deployments. The screenshot illustrates the supplied product build.
+
+CHAPTER 20 — Service catalogue and categorized requests
+Purpose and overview
+
+The service catalogue organizes common requests into service categories and subcategories, helping users select an appropriate classification before submitting a ticket. The supplied interface illustrates categories such as IT support, hardware, networking, access, facilities, HR, software and project support.
+
+How to use this feature
+
+Open Menu → All → Service catalogue. Browse the categories or use the search field to find the service needed. Expand or select a relevant category and choose the most suitable subcategory. Begin the associated request, verify the preselected classification, provide the required requester and description details, and attach permitted evidence if needed. Review the form before submitting.
+
+Expected result and follow-up
+
+A categorized ticket gives authorized staff better context for routing and reporting. After submission, verify the ticket reference, category, owner and status. If the needed category is unavailable, ask the administrator to review the catalogue instead of selecting an unrelated service without explanation.
+
+Important:  Catalogue classification and assignment rules may be configured by your organization. Available services can differ from the example screenshots.
+
+CHAPTER 21 — Employee centre and self-service
+Purpose and overview
+
+The Employee centre combines common self-service activities into a personal view. It provides shortcuts to tickets, service requests, employee requests and relevant help resources, allowing staff to obtain support without navigating administrative modules.
+
+How to use this feature
+
+Open Menu → All → Employee centre. Review the personal ticket indicators and recent records. Select Request a service to browse the catalogue and submit a categorized request. Use the leave/request shortcut to review or raise an employee request where available. Open Message HR to communicate with the relevant staff through the available messaging interface. Use knowledge links to review existing guidance before raising a duplicate issue.
+
+Expected result and follow-up
+
+The employee centre should help you locate your own pending work and follow its progress. After raising a service request, record the ticket reference and track updates through the personal dashboard or workspace. If an item requires a response, use its formal record to answer.
+
+Important:  HR messaging is useful for coordination but does not replace a formal request when approval or an audit trail is required.
+
+CHAPTER 22 — Knowledge base and self-help articles
+Purpose and overview
+
+The Knowledge module provides searchable reference material for recurring problems and standard procedures. It helps employees find guidance without creating unnecessary tickets and gives authorized staff a place to maintain operational instructions.
+
+How to use this feature
+
+Open Menu → All → Knowledge or the corresponding Business applications tile. Search for the subject or browse the available categories. Open the article that best matches your problem and read the instructions before acting. If the guidance resolves the issue, no new ticket may be necessary. If it does not, submit a ticket with the steps already attempted. Authorized admin and HR users can create or update articles through the available controls.
+
+Expected result and follow-up
+
+Users can return to the knowledge base when similar issues recur. Administrators should periodically review article accuracy and remove or correct outdated information using authorized editing actions. Keep knowledge articles clear and general enough for their intended audience.
+
+Important:  Do not publish passwords, private tokens, sensitive employee information or instructions that bypass access controls.
+
+CHAPTER 23 — Direct messages and conversations
+Purpose and overview
+
+The Messages module provides a communication space for colleagues. Direct conversations can support ticket handoffs, quick questions and team coordination. The supplied source also includes group conversations and membership operations where permitted.
+
+How to use this feature
+
+Open the message icon in the top bar or Business applications → Messages. Search for the intended colleague or select an existing conversation. Read the conversation history to confirm you have the correct recipient. Type a clear message in the composer and select Send. When coordinating an existing incident, include its reference so the recipient can locate the official record.
+
+Expected result and follow-up
+
+The message should appear in the selected conversation. The recipient can open the same conversation and reply when available. Use the chat interface for coordination and copy any substantive work decision or resolution into the ticket itself through its authorized conversation controls.
+
+Important:  Chat is not a replacement for assignment, acceptance, employee request approval or ticket closure. Those actions must be performed on the relevant record.
+
+CHAPTER 24 — Read and respond to messages
+Purpose and overview
+
+The recipient-side conversation displays the messages exchanged with a colleague. This allows the receiving user to review context and reply without losing the connection between the discussion and the relevant work.
+
+How to use this feature
+
+Open Messages using your own account and choose the conversation from the chat list. Read the newest message together with previous context. If it refers to a ticket, open the ticket separately and verify its reference, current assignment and status. Compose a response with the information requested, then send it to the correct conversation. Use the available group conversation controls only when the intended participants are authorized.
+
+Expected result and follow-up
+
+The other participant should see the reply in the conversation. If a ticket requires acceptance, progress or another state change, return to its detail page and perform that action there. For a formal request, retain the relevant decision on the request record.
+
+Important:  Check the recipient before sharing files or operational information. The screenshot is an example of the interface, not evidence of live delivery today.
+
+CHAPTER 25 — Initiate a voice or video call
+Purpose and overview
+
+Barid-IN includes calling controls in direct conversations. A voice or video call can be useful when a problem is difficult to explain by text or when colleagues need immediate coordination. The supplied implementation uses browser media and signaling; successful connection depends on the environment.
+
+How to use this feature
+
+Open a direct conversation with the colleague you intend to call. Select the phone or video icon as appropriate. Allow microphone or camera permission if the browser requests it. The call window displays the ringing state while the other participant is notified. Use the available microphone, camera and end-call controls. If the colleague is unavailable, end the call and send a message instead.
+
+Expected result and follow-up
+
+If the recipient accepts and the network and device conditions permit, the call can connect. Check that the intended audio or video is available. If connection fails, review browser permissions, media devices and connectivity, and use an alternative communication channel if necessary.
+
+Important:  Call screenshots document the interface; they do not demonstrate successful media transmission in the currently hosted application.
+
+CHAPTER 26 — Receive or decline an incoming call
+Purpose and overview
+
+An incoming call prompt identifies an attempted conversation and provides the recipient with a choice to accept or decline. This keeps call participation under the recipient’s control and allows users to continue their work when they are unavailable.
+
+How to use this feature
+
+When the incoming call appears, verify the caller and whether you are available. Select Accept if you want to join the call, and grant the appropriate microphone or camera permission if prompted. Select Decline if you are unable to participate. If you decline a work-related call, send a short message when appropriate to explain how the colleague can contact you.
+
+Expected result and follow-up
+
+An accepted call attempts to establish the media connection. Check the call state and verify whether both participants can communicate. A declined or unsuccessful call should not be treated as a completed conversation. Use Messages or the ticket record to continue the work if the call does not connect.
+
+Important:  Browser permission settings and network restrictions can prevent audio or video even when both users are signed in.
+
+CHAPTER 27 — Video call and local preview
+Purpose and overview
+
+The video-call interface provides a local preview and call controls so users can manage what is shared. Video can support remote troubleshooting or discussions where a visual explanation is useful, provided the participants and environment permit it.
+
+How to use this feature
+
+Choose the video-call control in a direct conversation. Review the local preview and allow camera and microphone permissions as needed. Position the camera appropriately before joining. Use the camera control to enable or disable video and the microphone control to mute or unmute audio. If a call is still ringing, wait for the recipient to accept or end the attempt when no longer required.
+
+Expected result and follow-up
+
+After connection, confirm that the intended participants can see or hear each other. If the camera preview is blank, verify the browser permission, selected camera and whether another application is using the device. End the call using the red control once the discussion is complete.
+
+Important:  Keep sensitive material out of camera view. The screenshot demonstrates the local interface, not verified remote media quality.
+
+CHAPTER 28 — In-call controls and call history
+Purpose and overview
+
+The call window allows participants to adjust media sharing during a conversation. The source also provides a Calls tab for call history. These controls help users distinguish the current call from previous attempts and manage their microphone and camera during a session.
+
+How to use this feature
+
+During a call, use the microphone button to mute when not speaking and the camera button to turn video on or off. If the other participant cannot hear you, check whether the microphone is muted and whether the browser has permission. Use the red end-call control to leave. Open the Calls tab in the messaging area to review available call history entries.
+
+Expected result and follow-up
+
+A completed call should return the user to the messaging workspace or the available call interface. Review the conversation afterward and record any formal ticket decision in the ticket history. If the connection or media fails, use text communication and investigate device or network settings separately.
+
+Important:  Call-history availability and connection results depend on the deployed signaling and media environment. No authenticated live call was performed for this manual.
+
+CHAPTER 29 — Schedule calendar
+Purpose and overview
+
+The Schedule calendar organizes meetings and events by date. It gives users a central place to review upcoming commitments and access saved schedules or alerts. The calendar and selected-day panel help users distinguish a day with no appointments from one with scheduled activities.
+
+How to use this feature
+
+Open Menu → All → Schedule calendar. Navigate to the month and day you need, then select a date to review its events. Open an existing meeting to see its details. Use Schedule a meeting or Add when creating a new event. Review the saved schedule and alerts where those views are available. Check the displayed date and time carefully before planning an activity.
+
+Expected result and follow-up
+
+The selected-day panel should reflect the meetings visible to the signed-in account. When a meeting is created or updated, return to its date to confirm that the calendar entry is correct. Users should also review notifications for invitations and reminders.
+
+Important:  Calendar visibility depends on meeting permissions and participants. A meeting not shown in your calendar may belong to another scope.
+
+CHAPTER 30 — Create a meeting and invite participants
+Purpose and overview
+
+The meeting form records the information participants need to attend an event: its purpose, timing, location or meeting link, agenda, reminders and invitees. It allows the organizer to coordinate participants through a structured schedule rather than sending informal messages alone.
+
+How to use this feature
+
+Open Schedule a meeting from the calendar. Enter a meaningful title and choose the event type. Set the date, start and end times, and provide a location or meeting link as appropriate. Add an agenda describing the purpose of the meeting. Select reminder timing, visibility and intended invitees from the available options. Check for conflicts and review the details before choosing Schedule & invite.
+
+Expected result and follow-up
+
+The meeting should appear on the selected date and the relevant invitees should receive the applicable in-app invitation or alert. Open the newly created event to verify the timing, participant list and meeting link. If any information is incorrect, use the organizer’s permitted editing controls.
+
+Important:  Use only authorized invitees and avoid sharing sensitive meeting links with unintended recipients.
+
+CHAPTER 31 — Review a scheduled meeting
+Purpose and overview
+
+After a meeting is created, the calendar provides a visual confirmation that the event is recorded for the intended date. The organizer and authorized participants can open its details to review the agenda, timing and invitations.
+
+How to use this feature
+
+Navigate to the scheduled date and choose the meeting entry. Compare the event’s displayed title and time with the information you submitted. Review the participant list and location or link in the detail panel. If you are the organizer and a change is necessary, use the available edit controls; cancel only when the meeting is no longer required. After a change, confirm the revised calendar entry.
+
+Expected result and follow-up
+
+Participants should use the recorded event details as their reference for attendance. If an invited user does not see the meeting, verify the invitee list and account scope. Reminders and alerts can assist with follow-up, but the event record is the authoritative schedule.
+
+Important:  A visible calendar entry confirms the application record, not that external calendar synchronization or email delivery has occurred.
+
+CHAPTER 32 — Meeting invitations, reminders and attendance
+Purpose and overview
+
+The meeting detail screen contains the information an invitee needs to decide whether to attend. It can display meeting timing, organizer, participants and relevant reminder or attendance controls. Saved events and alerts help participants track commitments.
+
+How to use this feature
+
+Open an invitation from the calendar or notification. Read the meeting title, date, start and end times, agenda and location or link. Use the available attendance response to communicate your decision. Save the event or configure the available reminder controls if needed. If an alert is no longer useful, use the supported dismissal or snooze action. Contact the organizer if essential information is missing.
+
+Expected result and follow-up
+
+The organizer can review the participant information and attendance state as supported by the implementation. Before the event starts, recheck the time and meeting link. If a conflict arises, update your response where permitted so the organizer can plan accordingly.
+
+Important:  The backend includes meeting conflict checks, saved events and alert actions. Exact behavior depends on the deployed version and account permissions.
+
+CHAPTER 33 — Notifications and action alerts
+Purpose and overview
+
+In-app notifications bring actionable updates to the signed-in user. Alerts can relate to ticket assignments, status activity, employee requests, scheduled meetings or other supported events. They help users discover work without continuously checking individual queues.
+
+How to use this feature
+
+Select the notification bell in the top navigation. Read the most recent alerts and open the one relevant to your work. Follow its linked record and verify the details before taking action. Use View all notifications to inspect the full list and mark alerts as read where supported. Check notifications alongside dashboard indicators, especially when waiting for an assignment or request decision.
+
+Expected result and follow-up
+
+Opening an alert should direct you toward the underlying record when that link is available. Take the appropriate action on that record: accept a ticket, answer a requester, respond to an invitation or review an employee request. The notification itself does not complete the workflow.
+
+Important:  An in-app notification is separate from an email job. Do not infer email delivery merely because an alert appears in the application.
+
+CHAPTER 34 — Bulk mailing and campaign creation
+Purpose and overview
+
+Bulk Mailing enables authorized users to communicate with multiple eligible recipients through one campaign. It is available from the right-side Menu for administrators and users granted mail.send. Recipient selection can use departments, teams and roles; To, CC and BCC choices help control the intended distribution.
+
+How to use this feature
+
+Open Menu → Bulk Mailing. Select recipients and verify the intended To, CC and BCC groups. Choose an optional template, write the subject and message, and attach permitted files if required. Review the preview, recipient count and message content before confirming the campaign. Use BCC where appropriate to protect recipient information. After submission, open Email Management to review the resulting jobs.
+
+Expected result and follow-up
+
+The source queues individual email jobs and deduplicates addresses. Review queued, sent or failed statuses rather than sending repeated campaigns when a delay occurs. The implementation limits each campaign to 1–2,000 recipients, up to 10 campaigns per sender per hour, and up to three 5 MB attachments in supported PDF, PNG, JPEG or UTF-8 TXT formats.
+
+Important:  Only send authorized organizational communications. A queued or sent status is not a guarantee that every recipient received the email in their inbox.
+
+CHAPTER 35 — Email management and delivery monitoring
+Purpose and overview
+
+Email Management provides visibility into automated and bulk email activity. Summary indicators show queued, sent, failed and pending work, alongside campaign and notification counts. The job list helps authorized staff investigate communication issues and distinguish an application notification from an email attempt.
+
+How to use this feature
+
+Open Menu → Email Management. Review the summary indicators, then filter by status, date or a relevant search term. Inspect the job’s recipient, event, status and attempt information. If a job failed, identify the cause and use Retry only when authorized and after the underlying problem is corrected. Administrators can review company-wide mail activity; delegated senders are limited to their own campaigns.
+
+Expected result and follow-up
+
+For an assigned ticket, compare the application’s ticket reference and recipient with the relevant email job. If the job is queued, allow the configured worker to process it. If failed, check server configuration and the error details. A sent result indicates provider acceptance, not confirmed inbox delivery.
+
+Important:  The supplied backend uses SMTP. Resend API integration was not verified in this archive. Keep mail credentials on the server and do not include them in documentation.
+
+CHAPTER 36 — Roles, permissions and navigation
+Purpose and overview
+
+Barid-IN uses role-based and company-scoped access. An administrator can manage company-wide tickets and tasks, people, reports, projects, settings and mail. HR users have scoped access to their own, assigned, HR-visible, team-related and watched tickets, employee requests, tasks, knowledge and appropriate reports. Employees primarily use their own raised or assigned work, watched tickets, personal tasks, projects, messaging and self-service features. The backend applies access restrictions independently of the visible interface.
+
+How to use this feature
+
+When onboarding an account, verify the person’s organization, active status, email, department and role. Use the top navigation for Dashboard, Visual task boards, Incidents, Favorites and Workspace. The top-right Menu contains the broader feature launcher and self-service sections. For an authorized sender, check Bulk Mailing and Email Management. Global search and the notification and message icons provide shortcuts to records and communication. Use the profile controls for available account updates and password changes.
+
+Expected result and follow-up
+
+Test the new account by signing in as that role with authorization. Confirm that the expected menus are visible, that its own records can be opened and that unrelated records are not accessible. When delegating mail access, grant only the necessary permission. Review access again when employees change teams or leave the organization.
+
+Important:  No separate HR-specific or profile screenshot was supplied. This chapter is grounded in the frontend navigation and backend access logic. Screenshots in earlier chapters illustrate the administrator and employee roles.
+
+Role validation example
+
+Administrator: open People, verify the user’s role and department, then review the configuration and mail permissions. HR: verify that relevant employee requests and HR-visible tickets are accessible, while unrelated records remain restricted. Employee: verify the personal dashboard, raised tickets, assigned work, tasks and messages. A watched ticket should remain read-only when the user has no other editing entitlement. If the user sees more access than expected, investigate before rollout.
+
+CHAPTER 37 — Ticket lifecycle, priority and SLA
+Purpose and overview
+
+The lifecycle provides a consistent framework for handling reported work. New and Open represent work entering or waiting in the queue. Assigned indicates an owner is selected; an employee may need to accept the assignment. In progress denotes active work, while Pending denotes a dependency or information that is not yet available. Resolved indicates that a solution has been recorded; Closed indicates completion of the closure process. Cancelled is a terminal withdrawal state. Reopening may be available for resolved or closed tickets when the problem persists.
+
+How to use this feature
+
+At triage, confirm the issue type, requester, classification and impact. Select an appropriate priority from Critical, High, Medium and Low, using the applicable organizational criteria. Assign an eligible owner, monitor acceptance and start work. Record updates and use pending only when appropriate. Before resolving, document what was done and verify the outcome. A requester or authorized user can confirm closure or reopen according to the permitted transitions.
+
+Expected result and follow-up
+
+SLA policies provide first-response and resolution targets based on priority and optional category. Review the deadline indicators on the ticket, and monitor escalated or SLA-breached queues. Administrators can configure SLA policies and routing; existing deadlines may remain unchanged when a policy is removed. Escalation should be accompanied by clear context and reviewed by the responsible staff.
+
+Important:  Use the actions actually available on the ticket rather than assuming every state can transition to every other state. Permissions and acceptance affect allowed transitions.
+
+Review each stage
+
+At intake, verify that the ticket has enough information to route. At assignment, verify acceptance and ownership. During progress, review the latest requester communication and any dependency. At resolution, confirm that the solution is documented. At closure, confirm the final state and review whether further work is required. Use the priority and SLA filters to focus on time-sensitive incidents, and compare the status ribbon with the history to identify unexpected transitions.
+
+CHAPTER 38 — Projects and related tasks
+Purpose and overview
+
+The Projects module organizes work around an initiative rather than a single service incident. Projects can have members and related tickets and tasks, giving authorized users a way to monitor support work and delivery commitments in context. Administrators can create, edit or delete projects; staff and employees see projects within their permitted scope.
+
+How to use this feature
+
+Open Business applications → Projects. Select an existing project to review its status, members and associated work. If authorized to create a project, enter the required information, identify the appropriate participants and save it. When creating a related ticket, choose the relevant project where available. Use To-do to maintain the associated tasks, assignees, priorities and due dates. Review linked records rather than relying solely on the project summary.
+
+Expected result and follow-up
+
+During a project review, identify overdue tasks, unresolved tickets and unclear ownership. Open the corresponding record and update it using its own permitted workflow. Verify that the project summary reflects the relevant work. Before deleting a project, review its associated records and follow organizational retention requirements.
+
+Important:  No dedicated Projects screenshot was supplied. This explanation is based on Projects.tsx, the project routes and the related ticket/task features in the archive.
+
+Project review example
+
+For a project with network setup and equipment support, review the project members and each related ticket. A ticket should have its own owner and service status; a task should have its own assignee and due date. When an issue is resolved, update that ticket independently of any other project task. Confirm the project information before exporting or sharing progress, and avoid marking unrelated work complete solely because a single support ticket is resolved.
+
+CHAPTER 39 — Reports and activity log
+Purpose and overview
+
+Reports convert operational records into summaries for workload and service review. Administrator and HR report families include ticket volume, status, priority, category, SLA compliance, resolution time, department workload, project support and employee requests. Agent and team performance are administrator-only. Employee reports focus on personal ticket history, status, tasks and project progress. All reports are constrained by permissions and selected dates.
+
+How to use this feature
+
+Open Business applications → Reports, select the report that answers your operational question and set the relevant period. Run the report and review the resulting records or totals. Export CSV where available for authorized analysis. Compare like-for-like date ranges and filters when reviewing performance. To investigate a specific change, authorized staff can open Activity log and inspect its actor, action, entity and time information.
+
+Expected result and follow-up
+
+Use reports to identify recurring problems, slow resolution or overloaded departments, then inspect the underlying tickets. Use the activity log to investigate changes rather than assuming that a summary reveals their cause. Keep exports restricted to the people entitled to see the underlying records.
+
+Important:  No dedicated report or activity-log screenshot was supplied. This chapter is based on Reports.tsx, ActivityLog.tsx and the corresponding backend routes.
+
+Reporting review example
+
+Run a ticket status report for a defined reporting period and compare the distribution of open and resolved work. Then review SLA compliance and resolution time for the same period, considering category and department filters. If the results show an unusual change, locate the relevant ticket and examine its history or the activity log. Export only the authorized report data and retain the selected filters and dates so that the review can be reproduced.
+
+CHAPTER 40 — Helpdesk configuration and organizational setup
+Purpose and overview
+
+Configuration enables administrators to adapt the helpdesk to the organization. General and Branding settings define the visible organization information. Departments and Teams establish routing and membership. Ticket categories and subcategories organize requests; assignment rules associate categories with eligible teams or users and control relevant HR visibility. SLA policies define response and resolution targets. Priorities, statuses, notifications, roles and permissions provide operational controls.
+
+How to use this feature
+
+Open Business applications → Configuration. Start by reviewing the organization and branding. Create or validate departments and teams, including appropriate leads and membership. Review active employee accounts and their roles. Configure ticket categories and subcategories so common services can be classified accurately. Set assignment rules for the appropriate category, team or owner, then configure SLA policies according to the organization’s service commitments. Review notification and email settings and the roles/permissions tabs.
+
+Expected result and follow-up
+
+Use a small authorized test group before rolling out changes. Raise a categorized ticket, verify routing, accept it as the assigned employee, record progress, resolve and close it. Check that the expected alerts and reports reflect the workflow. Review changes with administrators before applying them broadly.
+
+Important:  No dedicated configuration screenshot was supplied. Instructions are based on Configuration.tsx and config routes. Existing linked categories may need archival rather than deletion; review dependencies before changing settings.
+
+Pre-rollout checks
+
+Validate that categories map to the intended assignment rules, that eligible staff belong to the correct teams, and that SLA targets are appropriate for the configured priority. Confirm that the roles and permissions enable the intended workflows without exposing unrelated records. Test both an employee-created request and a staff-assigned request, and review the expected acceptance state. Document the configuration decision and avoid changing a live rule without understanding the impact on existing work.
+
+CHAPTER 41 — Automatic ticket emails and SMTP configuration
+Purpose and overview
+
+The backend implements a persistent mail event and job queue. Applicable events include ticket creation and assignment, reassignment, acceptance or decline, status and priority changes, replies, escalation, resolution, closure, reopening and deadline warnings. Employee request decisions can also generate email. Recipients are selected according to the event and routing, including the requester, assignee, relevant staff, team lead or department head and watchers where applicable. Preferences and active-account status affect delivery.
+
+How to use this feature
+
+Configure SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD and the sender identity in the backend environment using the variable names required by the deployed source. Open Configuration → Email to review the setup and send an authorized test email. For a workflow test, assign a ticket to an employee with a valid address; check the employee’s dashboard, notifications and the job in Email Management. Verify the actual inbox and spam folder if possible.
+
+Expected result and follow-up
+
+If delivery fails, review job status and error details, confirm the address and mail preferences, and check the backend configuration and worker. Correct the underlying issue before retrying. A sent job indicates that the provider accepted it, not that it reached the recipient’s inbox. The source archive reviewed here implements SMTP; Resend integration was not verified.
+
+Important:  Never publish environment secrets, API keys or passwords. The mail worker and provider must be available for email delivery; application record creation and email delivery are separate operations.
+
+Email verification sequence
+
+Create one authorized training ticket, assign it to an active employee and record the ticket reference. Confirm that the assignment is visible in the employee account and that the notification is present. Find the corresponding email job and verify its recipient, event, status and attempts. For a failed job, correct the actual configuration or address issue before retrying. For a sent job, ask the intended recipient to verify the mailbox. Repeat the check for a status update or resolution rather than assuming one successful test validates every event.
+
+CHAPTER 42 — End-to-end scenario: administrator to employee
+Purpose and overview
+
+Consider an administrator creating a network incident titled “Cannot connect to office VPN” for an employee. The objective is to demonstrate the complete ticket lifecycle and verify that the employee can discover, accept and complete the work while the administrator retains oversight. This is an illustrative training scenario, not a live test result.
+
+How to use this feature
+
+The administrator opens Report an incident, enters a clear description, selects a networking category and appropriate priority, chooses the requester and assigns an eligible employee. After submission, the administrator records the reference and checks the ticket detail. The employee signs in, opens the notification or assigned queue, confirms the reference and accepts the assignment. The employee starts work, records investigation progress and requests further information if needed. Once the issue is fixed, the employee records the solution and resolves the ticket. The requester or authorized staff reviews the result and closes it, or reopens it if the issue remains.
+
+Expected result and follow-up
+
+At each stage, compare the status, assignee and history with the expected action. Check the employee’s visibility and notifications, then use Email Management to identify applicable email jobs. Confirm the recipient mailbox independently. At completion, review the dashboard, reports and activity log where authorized to ensure the record is traceable.
+
+Important:  This scenario should be carried out in an approved test environment or with an authorized training record. Do not change production records solely to demonstrate a workflow.
+
+Training acceptance criteria
+
+The test is complete when the administrator can locate the ticket, the employee can view and accept the assignment, the employee can record progress and resolution, and the authorized requester or staff member can close or reopen the record. Check that the ticket reference is unchanged throughout. Record the in-app notification result, email job status and inbox result independently. If any criterion fails, retain the reference and investigate the appropriate module before conducting a new test.
+
+CHAPTER 43 — Troubleshooting and support
+Purpose and overview
+
+When a feature does not behave as expected, first distinguish a visibility or permission issue from a workflow, configuration or network issue. Record the relevant ticket or job reference, user role, time and action attempted. Avoid sharing credentials or confidential data when requesting assistance.
+
+How to use this feature
+
+For sign-in failures, verify the organization email and account status, then ask an administrator to reset access if necessary. For a missing ticket, confirm the requester, assignee, company scope and filters. For missing Bulk Mailing, verify the administrator role or mail.send permission and check the right-side Menu. For missing email, inspect queued or failed jobs, address, preferences, SMTP setup and the spam folder. For call issues, check microphone and camera permissions, available devices, browser and connectivity. For meetings, verify the invitee list and event date. For an unbuilt or unknown route, the source includes a 404 - page not found ERROR screen with navigation back to the dashboard or previous page.
+
+Expected result and follow-up
+
+When escalating an issue, include a clear description of the expected result, actual result and steps to reproduce it. Include the appropriate ticket reference and a redacted screenshot. An administrator should verify permissions and configuration before making broader changes or retrying multiple email jobs.
+
+Important:  No dedicated 404 or troubleshooting screenshot was supplied. The error-page behavior is based on NotFound.tsx. Live hosting, email delivery and authenticated workflows were not independently verified.
+
+Information to collect for support
+
+Record the module name, role, ticket or job reference, exact action and visible error text. Note the selected filters and whether the issue affects only one account or several authorized accounts. If reporting a call problem, include whether the browser granted camera and microphone permissions. If reporting email delivery, include the job status rather than any mail password. Provide a redacted screenshot and the expected result so support can reproduce the issue without needing access to sensitive information.

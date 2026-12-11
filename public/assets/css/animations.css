@@ -1,0 +1,88 @@
+/* ==========================================================================
+   Animations. Initial "hidden" states only apply when boot.js has marked the page
+   `.anim-ready` (JavaScript on, reduced-motion off). If GSAP fails to load the
+   `.no-gsap` fallback reveals everything, so content is never stuck invisible.
+   ========================================================================== */
+
+/* Brand artwork fades in on load (the image itself is never altered or moved) */
+.bg-fixed { animation: bgIn 1.6s ease-out both; }
+@keyframes bgIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* Hero intro + scroll reveals (driven by GSAP) */
+.anim-ready .hero-anim { opacity: 0; }
+.anim-ready .hero-title .line-inner { opacity: 0; }
+.anim-ready .reveal { opacity: 0; }
+.anim-ready.no-gsap .hero-anim,
+.anim-ready.no-gsap .reveal { opacity: 1 !important; transform: none !important; }
+.anim-ready.no-gsap .hero-title .line-inner { opacity: 1 !important; transform: none !important; }
+
+/* Gold light sweep across the heading */
+.sweep {
+    background: linear-gradient(100deg, #d9dee8 0%, #ffffff 38%, #ffd77a 50%, #ffffff 62%, #d9dee8 100%);
+    background-size: 260% 100%; background-position: 100% 0;
+    -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+    animation: sweep 7s ease-in-out infinite;
+}
+.sweep-gold { background-image: linear-gradient(100deg, #e9ac36 0%, #ffd77a 38%, #ffffff 50%, #ffd77a 62%, #e9ac36 100%); }
+.sweep-delay-1 { animation-delay: .6s; }
+.sweep-delay-2 { animation-delay: 1.2s; }
+@keyframes sweep {
+    0%, 12% { background-position: 100% 0; }
+    55%, 100% { background-position: 0% 0; }
+}
+
+/* Floating digital elements + light orbs */
+.floaters .floater { animation: floaty 7s ease-in-out infinite; }
+.floaters .f2 { animation-delay: -2s; }
+.floaters .f3 { animation-delay: -4s; }
+.floaters .f4 { animation-delay: -1s; }
+@keyframes floaty { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-14px) rotate(4deg); } }
+.orb-blue { animation: orbDrift 16s ease-in-out infinite alternate; }
+.orb-gold { animation: orbDrift 20s ease-in-out infinite alternate-reverse; }
+@keyframes orbDrift { from { transform: translate(0, 0) scale(1); } to { transform: translate(40px, -30px) scale(1.15); } }
+
+/* Scroll indicator */
+.scroll-hint .arrow { animation: bob 1.8s ease-in-out infinite; }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+
+/* Division cards: rotating border, drifting light, flowing network, rising code */
+@property --ang { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.dc-border { animation: borderSpin 7s linear infinite; }
+@keyframes borderSpin { to { --ang: 360deg; } }
+.dc-fx::before { animation: dcDrift 18s ease-in-out infinite alternate; }
+@keyframes dcDrift { from { transform: translate(-3%, -2%) scale(1); } to { transform: translate(4%, 3%) scale(1.12); } }
+.dc-network .edge, .global-network .edge { stroke-dasharray: 4 7; animation: edgeFlow 9s linear infinite; animation-delay: calc(var(--i) * -.45s); }
+@keyframes edgeFlow { to { stroke-dashoffset: -110; } }
+.dc-network .node, .global-network .node { transform-box: fill-box; transform-origin: center; animation: nodePulse 3.4s ease-in-out infinite; animation-delay: calc(var(--i) * -.3s); }
+@keyframes nodePulse { 0%, 100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.5); } }
+.code-particles span { animation: codeRise var(--t) linear infinite; animation-delay: calc(var(--d) * -1); }
+@keyframes codeRise {
+    0% { transform: translateY(0); opacity: 0; }
+    12% { opacity: .6; }
+    80% { opacity: .3; }
+    100% { transform: translateY(-720px); opacity: 0; }
+}
+
+/* Cursor glow (desktop, fine pointer only – element is created/enabled by JS) */
+.cursor-glow {
+    position: fixed; left: 0; top: 0; width: 360px; height: 360px; margin: -180px 0 0 -180px; z-index: -1;
+    border-radius: 50%; pointer-events: none; opacity: 0; transition: opacity .5s;
+    background: radial-gradient(circle, rgba(0, 166, 255, .17), rgba(233, 172, 54, .06) 45%, transparent 70%);
+}
+.cursor-glow.on { opacity: 1; }
+
+/* Section headings: gold underline grows in */
+.section-head h2::after { content: ""; display: block; width: 74px; height: 3px; margin-top: .8rem; border-radius: 3px; background: var(--gold-grad); transform-origin: left; transform: scaleX(var(--u, 1)); }
+.section-head.center h2::after { margin-inline: auto; transform-origin: center; }
+
+/* Mobile menu transition helpers */
+.primary-nav { transition: opacity .3s var(--ease), transform .35s var(--ease), visibility .35s; }
+
+/* Reduced motion: no decorative animation, instant transitions */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+    .hero-canvas, .code-particles, .cursor-glow, .floaters { display: none !important; }
+    .sweep { background-position: 100% 0; }
+    .division-card { transform: none !important; }
+}

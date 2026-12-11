@@ -1,0 +1,124 @@
+/* ==========================================================================
+   Responsive rules: desktop → laptop → tablet → phone. No horizontal scrolling.
+   ========================================================================== */
+
+/* Keep the artwork's logo in view on tall, narrow screens: the image is much wider than a
+   portrait phone, so shift the focal point left to the AGS emblem instead of the dead centre. */
+@media (max-aspect-ratio: 4/5) {
+    .bg-fixed { background-position: 29% center; }
+}
+
+/* Laptop */
+@media (max-width: 1180px) {
+    .industry-grid { grid-template-columns: repeat(4, 1fr); }
+    .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; }
+    .footer-grid .footer-col:last-child { grid-column: 1 / -1; }
+    .footer-grid .footer-col:last-child .contact-list { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Navigation collapses to the hamburger menu */
+@media (max-width: 1100px) {
+    .nav-toggle { display: block; }
+    .primary-nav {
+        position: fixed; inset: 0 0 auto 0; top: 0; padding: calc(var(--header-h) + .5rem) 1.25rem 1.5rem;
+        background: rgba(2, 8, 23, .96); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
+        border-bottom: 1px solid rgba(233, 172, 54, .3); box-shadow: 0 30px 60px rgba(0, 0, 0, .6);
+        max-height: 100vh; overflow-y: auto; z-index: 1;
+        opacity: 0; visibility: hidden; transform: translateY(-16px);
+    }
+    .site-header.open .primary-nav { opacity: 1; visibility: visible; transform: none; }
+    .site-header.open { background: rgba(2, 8, 23, .96); }
+    .primary-nav ul { flex-direction: column; align-items: stretch; gap: 0; }
+    .primary-nav a:not(.btn) { padding: .95rem .4rem; font-size: 1.05rem; border-bottom: 1px solid rgba(217, 222, 232, .1); }
+    .primary-nav a:not(.btn)::after { left: .4rem; right: auto; width: 46px; bottom: .45rem; }
+    .nav-cta { margin: 1.2rem 0 0; }
+    .nav-cta .btn { width: 100%; padding: .95rem; }
+    body.menu-open { overflow: hidden; }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    .division-grid { grid-template-columns: 1fr; }
+    .contact-layout { grid-template-columns: 1fr; }
+    .hero-panel { grid-template-columns: 1fr; gap: 1rem; }
+    .industry-grid { grid-template-columns: repeat(3, 1fr); }
+    .floaters { display: none; }
+    .service-row { grid-template-columns: auto 1fr; }
+    .service-row .btn { grid-column: 1 / -1; justify-self: start; }
+
+    /* Timeline turns vertical */
+    .timeline { grid-template-columns: 1fr; gap: 1.6rem; margin-top: 2rem; }
+    .timeline-line { left: 28px; right: auto; top: 28px; bottom: 28px; width: 3px; height: auto; }
+    .timeline-progress { transform: scaleY(var(--p, 1)); transform-origin: top; }
+    .step { text-align: left; padding: 0 0 0 80px; min-height: 58px; }
+    .step-dot { position: absolute; left: 0; top: 0; margin: 0; }
+}
+
+/* Phone */
+@media (max-width: 767px) {
+    :root { --header-h: 68px; }
+    .brand img { height: 38px; }
+    .brand-text strong { font-size: 1.5rem; }
+    .brand-text span { font-size: .62rem; letter-spacing: .08em; }
+
+    /* Phones get their own portrait hero artwork (logo, services icons, team scene) instead of the wide desktop one. */
+    .bg-fixed {
+        background-image: url("../images/AGS-mobile-hero.jpg");
+        background-position: center top;
+        background-size: cover;
+    }
+    /* The artwork already carries its own glow/particles, so the extra hero effects are switched off. */
+    .hero .orb, .hero-canvas { display: none; }
+
+    /* The first screen shows the brand artwork; the headline panel peeks in from the bottom. */
+    .hero { min-height: 100svh; }
+    .hero-title { font-size: clamp(1.35rem, 6.2vw, 1.9rem); }
+    .hero-cta .btn { flex: 1 1 100%; }
+
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    /* Stats stay in 3 columns on phones too (number on top, label below) */
+    .stat-strip { grid-template-columns: repeat(3, 1fr); gap: 0; }
+    .stat-strip li { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: .5rem; padding: .2rem .35rem; }
+    .stat-strip strong { font-size: clamp(1.9rem, 9vw, 2.4rem); }
+    .stat-strip span { font-size: .62rem; letter-spacing: .1em; line-height: 1.35; }
+    .glance .stat-strip li { padding: .3rem .4rem; gap: .5rem; }
+    .industry-grid { grid-template-columns: repeat(2, 1fr); gap: .8rem; }
+    .industry-card { padding: 1.1rem .6rem; }
+    .dc-services { grid-template-columns: 1fr; }
+    .dc-btn { align-self: stretch; }
+    .division-ags .dc-ags-content { flex-direction: column; text-align: center; gap: .6rem; }
+    .dc-ags-text { align-items: center; }
+    .form-grid { grid-template-columns: 1fr; }
+    .job-row { flex-direction: column; align-items: flex-start; }
+    .job-row .btn { width: 100%; }
+    .job-card summary { flex-direction: column; align-items: flex-start; }
+    .job-actions { width: 100%; justify-content: space-between; }
+    .footer-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+    .footer-grid .footer-col:last-child .contact-list { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; align-items: flex-start; }
+    .panel { border-radius: 22px; }
+    .tab { flex: 1 1 100%; justify-content: center; }
+}
+
+@media (max-width: 380px) {
+    .hero-title { font-size: 1.25rem; }
+    .stat-strip span { font-size: .56rem; letter-spacing: .06em; }
+    .brand-text strong { font-size: 1.15rem; }
+    .brand-text span { font-size: .56rem; }
+}
+
+/* Large monitors */
+@media (min-width: 1600px) {
+    .container, .hero-inner { width: min(1320px, calc(100% - 4rem)); }
+}
+
+@media print {
+    .bg-fixed, .bg-veil, .cursor-glow, .site-header, .hero-canvas { display: none !important; }
+    body { color: #000; background: #fff; }
+    .panel, .card { background: #fff; color: #000; box-shadow: none; border-color: #ccc; }
+}
+
+/* Decorative glows must never create horizontal scrolling */
+html, body { overflow-x: clip; max-width: 100%; }
+.hero { overflow-x: clip; }
