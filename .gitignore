@@ -1,8 +1,12 @@
-
-# secrets / local config
+# Local configuration and credentials
 .env
-.env.local
+.env.*
+!.env.example
 
+# Generated artifacts
 node_modules/
 dist/
 dist-help-preview/
+*.log
+
+hostinger-upload/

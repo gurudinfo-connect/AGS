@@ -3,6 +3,9 @@
 Built only with **React, HTML, CSS and JavaScript** (Vite is used just to bundle it). No PHP, no MySQL, no GSAP.
 
 ## Run
+
+**Security update:** Node.js 22 LTS (22.12 or newer), Vite 8.4.2 and React plugin 6.3.1. The obsolete Vite 5/esbuild 0.21.5 lockfile has been removed; run `npm install` once to generate a new lockfile, then use `npm ci` for reproducible builds. The default build now requires a successful zero-finding npm audit. Read [SECURITY-DEPLOYMENT.md](SECURITY-DEPLOYMENT.md) before hosting.
+
 ```
 npm install
 npm run dev      # development, http://localhost:5173
@@ -40,7 +43,7 @@ The Services page and Send ME/U Help Center are visible in every build. The norm
 ### Run on Windows / PowerShell
 
 ```powershell
-npm ci
+npm install
 npm run dev
 ```
 
@@ -74,12 +77,12 @@ Routes:
 - `/#/services/barid-help/documents` — all 43 chapters
 - `/#/services/barid-help/faq` — 40 FAQs
 
-Run `npm ci` then `npm run dev` to view both Help Centers. `npm run build` produces the public text-based Barid-IN guides in `dist/`. The original 46-page Barid-IN Word manual and 35 chapter screenshots are included in `src/assets/barid-review/` and enabled only for development and `npm run build:help-preview` / `npm run preview:help`. The screenshots contain employee or test-workspace information: redact and approve them before switching the `#barid-review-assets` alias in `vite.config.js` to the illustrated asset module for production. The preview is not access control; keep it private. Send ME/U legal drafts remain review-only; public guidance and FAQs are available in all builds.
+Run `npm install` on first setup, then `npm run dev` to view both Help Centers. `npm run build` produces the public text-based Barid-IN guides in `dist/`. The original 46-page Barid-IN Word manual and 35 chapter screenshots are included in `src/assets/barid-review/` and enabled only for development and `npm run build:help-preview` / `npm run preview:help`. The screenshots contain employee or test-workspace information: redact and approve them before switching the `#barid-review-assets` alias in `vite.config.js` to the illustrated asset module for production. The preview is not access control; keep it private. Send ME/U legal drafts remain review-only; public guidance and FAQs are available in all builds.
 
 Content lives in `src/data/baridDocuments.json`, `src/data/baridHelp.js`, `public/assets/barid-user-guide.txt`; the page is `src/pages/BaridHelp.jsx`. The uploaded ticketing application source was used to cross-check routes and mail behavior; no ticketing backend files, environment credentials or repository history were copied into AGS. Links to the product and application come from the supplied manual. SMTP is the provider in the supplied source; actual delivery and live deployment are not verified. The chapter text was compared with the original document and original manual bytes verified. JSX was syntax-transpiled for isolated browser testing; the normal Vite build, actual downloads and full browser regression require verification in your environment.
 
 ## Deploy both Help Centers
 
-Use `npm ci && npm run build` and publish `dist` on Vercel, Render Static Site and Netlify. If the repository contains the AGS folder, select AGS as the root/base directory. For a Render Web Service, use your existing working static-server start command. Do not use `build:help-preview` for public hosting. No new environment variables are required for either Help Center. Keep existing EmailJS settings unchanged. Verify both cards at `/#/services` and routes `/#/services/sendme-help` and `/#/services/barid-help`.
+After generating and committing the new lockfile, use `npm ci && npm run build` and publish `dist` on Vercel, Render Static Site and Netlify. If the repository contains the AGS folder, select AGS as the root/base directory. For a Render Web Service, use your existing working static-server start command. Do not use `build:help-preview` for public hosting. No new environment variables are required for either Help Center. Keep existing EmailJS settings unchanged. Verify both cards at `/#/services` and routes `/#/services/sendme-help` and `/#/services/barid-help`.
 
 Visibility fix verification: isolated Chromium checks with simulated production and development environment values passed both Services cards, both Help Center routes, all 23 Send ME/U topic routes, 43 Barid-IN directory entries, 40 + 15 FAQs, search, mobile navigation, and mode-specific original-download visibility. This was not a Vite production build; run the standard build on your host.
