@@ -14,8 +14,3 @@ export const paragraphs = (text) =>
   String(text || '').split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
 
 export const serviceTitleList = (services) => services.map((s) => s.title);
-
-/** Malformed percent-encoded URL components must not crash the application. */
-export const safeDecode = (value) => {
-  try { return decodeURIComponent(value); } catch { return ''; }
-};

@@ -1,13 +1,64 @@
-# Hostinger Apache/LiteSpeed: deploy ONLY the contents of dist/ into public_html.
-# No redirect here: enable Force HTTPS and SSL in hPanel to avoid proxy loops.
+# ============================================================================
+# AGS – AIyyaaR Global Solutions  |  Hostinger (Apache / LiteSpeed) hardening
+# Upload this file together with the rest of the "dist" contents to public_html.
+# ============================================================================
+
+# --- Never list folders, never leak server details --------------------------
+Options -Indexes
+ServerSignature Off
+
+# --- Force HTTPS -------------------------------------------------------------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Block hidden files/folders (.env, .git, .htpasswd …) but allow /.well-known/
+  RewriteRule "(^|/)\.(?!well-known/)" - [F,L]
+
+  # Block source / config / backup files should they ever be uploaded by mistake
+  RewriteRule "(^|/)(package(-lock)?\.json|vite\.config\.[a-z]+|README\.md|node_modules)(/|$)" - [F,L]
+  RewriteRule "\.(env|log|sql|bak|old|orig|swp|zip|tar|gz|map)$" - [F,L]
+</IfModule>
+
+# --- Security headers --------------------------------------------------------
 <IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "DENY"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-  # Inline styles are needed by the existing React layout; scripts remain restricted.
-  Header always set Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.recaptcha.net/recaptcha/; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.gstatic.com https://www.google.com; font-src 'self'; connect-src 'self' https://api.emailjs.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; form-action 'self'; upgrade-insecure-requests"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always unset X-Powered-By
+  Header unset X-Powered-By
+
+  # Content-Security-Policy
+  #  - scripts/fonts/images only from this site
+  #  - the only outside connection allowed is EmailJS (careers form)
+  #  - if you later turn on reCAPTCHA (VITE_RECAPTCHA_SITE_KEY), add:
+  #      script-src  https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/
+  #      frame-src   https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.emailjs.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+
+  # Long cache for fingerprinted build files, always-fresh for the HTML entry
+  <FilesMatch "\.(js|css|woff2|webp|png|jpg|jpeg|ico|svg)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(html|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
 </IfModule>
-<FilesMatch "^(\.env(\..*)?|package(-lock)?\.json|vite\.config\..*|\.gitignore)$">
-  Require all denied
-</FilesMatch>
+
+# --- Only allow the HTTP methods a static site needs --------------------------
+<IfModule mod_rewrite.c>
+  RewriteCond %{REQUEST_METHOD} !^(GET|HEAD|OPTIONS)$ [NC]
+  RewriteRule .* - [F,L]
+</IfModule>
+
+# --- Correct MIME types -------------------------------------------------------
+<IfModule mod_mime.c>
+  AddType application/javascript .js .mjs
+  AddType font/woff2 .woff2
+  AddType image/webp .webp
+</IfModule>

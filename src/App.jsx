@@ -5,7 +5,6 @@ import Footer from './components/Footer.jsx';
 import { useReveal, useScrollState, usePointerEffects } from './hooks/useEffects.js';
 import { SITE_NAME } from './data/site.js';
 import services from './data/services.js';
-import { safeDecode } from './utils.js';
 import { helpRoot } from './data/sendmeHelp.js';
 import { baridHelpRoot } from './data/baridHelp.js';
 const BaridHelp = lazy(() => import('./pages/BaridHelp.jsx'));
@@ -40,9 +39,9 @@ function resolve(path) {
   if (path === helpRoot || path.startsWith(helpRoot + '/')) {
     return { Page: SendmeHelp, ...meta('Send ME/U Help Center | AGS', 'Send ME/U user guidance, document topics and FAQs.', 'services', 'page-sendme-help'), standalone: true };
   }
-  if (Object.hasOwn(ROUTES, path)) return ROUTES[path];
+  if (ROUTES[path]) return ROUTES[path];
   if (path.startsWith('/service/')) {
-    const svc = services.find((s) => s.slug === safeDecode(path.split('/')[2] || ''));
+    const svc = services.find((s) => s.slug === decodeURIComponent(path.split('/')[2] || ''));
     return {
       Page: ServiceDetail, nav: 'services', body: 'page-inner',
       title: svc ? `${svc.title} | ${SITE_NAME}` : `Service not found | ${SITE_NAME}`,

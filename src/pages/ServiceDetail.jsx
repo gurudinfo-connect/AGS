@@ -5,11 +5,11 @@ import Breadcrumb from './Breadcrumb.jsx';
 import Cta from '../sections/Cta.jsx';
 import site from '../data/site.js';
 import services from '../data/services.js';
-import { asset, paragraphs, safeDecode } from '../utils.js';
+import { asset, paragraphs } from '../utils.js';
 
 export default function ServiceDetail() {
   const { path } = useRoute();
-  const slug = safeDecode(path.split('/')[2] || '');
+  const slug = decodeURIComponent(path.split('/')[2] || '');
   const svc = services.find((s) => s.slug === slug);
 
   if (!svc) {

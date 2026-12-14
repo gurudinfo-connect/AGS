@@ -13,9 +13,7 @@ const CANDIDATE_TEMPLATE_ID = env.VITE_EMAILJS_CANDIDATE_TEMPLATE_ID;
 const RECAPTCHA_SITE_KEY = env.VITE_RECAPTCHA_SITE_KEY || '';
 
 /** Largest resume we will try to send. Match this to your EmailJS plan's attachment limit. */
-const configuredResumeMB = Number(env.VITE_EMAILJS_MAX_ATTACHMENT_MB);
-export const MAX_RESUME_MB = Number.isFinite(configuredResumeMB) && configuredResumeMB > 0
-  ? Math.min(configuredResumeMB, 30) : 2;
+export const MAX_RESUME_MB = Number(env.VITE_EMAILJS_MAX_ATTACHMENT_MB) || 5;
 
 export const ALLOWED_RESUME_EXT = /\.(pdf|docx?)$/i;
 export const ALLOWED_RESUME_MIME = [

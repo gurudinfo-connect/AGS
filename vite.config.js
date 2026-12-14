@@ -6,8 +6,5 @@ import { fileURLToPath } from 'node:url';
 export default defineConfig(({ mode, command }) => ({
   resolve: { alias: { '#barid-review-assets': fileURLToPath(new URL(command === 'serve' || mode === 'help-preview' ? './src/data/baridReviewAssets.js' : './src/data/baridReviewDisabled.js', import.meta.url)), '#sendme-help-content': fileURLToPath(new URL(command === 'serve' || mode === 'help-preview' ? './src/data/sendmeReviewContent.js' : './src/data/sendmePublicContent.js', import.meta.url)) } },
   base: './',
-  server: { host: '127.0.0.1' },
-  preview: { host: '127.0.0.1' },
-  build: { sourcemap: false },
   plugins: [react(), { name: 'sendme-preview-noindex', transformIndexHtml() { return mode === 'help-preview' ? [{ tag: 'meta', attrs: { name: 'robots', content: 'noindex, nofollow' }, injectTo: 'head' }] : []; } }],
 }));
